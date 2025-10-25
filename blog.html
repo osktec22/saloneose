@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SALONE-OSE</title>
+  <link rel="icon" href="assets/images/logomain.png" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  
+<header class="sticky">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="EmeraldBlur Home">
+       <img src="assets/images/logomain.png" alt=""/><span class="name"></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    <nav>
+      <ul>
+        <li><a class="" href="index.html">Home</a></li>
+        <li><a class="" href="listings.html">Listings</a></li>
+        <li><a class="" href="about.html">About</a></li>
+        <li><a class="active" href="blog.html">Blog</a></li>
+        <li><a class="" href="contact.html">Contact</a></li>
+        <li><button class="btn btn--primary open-inquiry" type="button">Inquiry</button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  
+<div class="modal" id="inquiryModal" role="dialog" aria-modal="true" aria-labelledby="inqTitle">
+  <div class="panel">
+    <div class="hd">
+      <h3 id="inqTitle" style="margin:0">Quick Inquiry</h3>
+      <button class="close" id="closeModal" aria-label="Close">✕</button>
+    </div>
+    <form id="inquiryForm">
+      <div class="form-row">
+        <div>
+          <label class="required">Name</label>
+          <input class="input" name="name" placeholder="Esther Fatu Kargbo" required>
+        </div>
+        <div>
+          <label class="required">Email</label>
+          <input class="input" type="email" name="email" placeholder="saloneose@email.com" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div>
+          <label>Phone</label>
+          <input class="input" name="phone" placeholder="+232 79 123 456">
+        </div>
+        <div>
+          <label>Interest</label>
+          <select name="interest" class="input">
+            <option>Rent</option>
+            <option>Sell</option>
+            <option>Buy</option>
+          </select>
+        </div>
+      </div>
+      <div style="margin-top:0.6rem">
+        <label class="required">Message</label>
+        <textarea class="input" name="message" rows="4" placeholder="Tell us how we can help you out..." required></textarea>
+      </div>
+      <div style="display:flex;gap:0.5rem;justify-content:flex-end;margin-top:0.8rem">
+        <button type="button" class="btn" onclick="document.getElementById('inquiryModal').classList.remove('open')">Cancel</button>
+        <button class="btn btn--primary" type="submit">Send Inquiry</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  
+<section class="section">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
+      <h2>Blog</h2>
+      <input id="blogSearch" class="input" placeholder="Search posts..." style="width:260px">
+    </div>
+    <div class="grid" style="margin-top:1rem">
+      <article class="card blog-card">
+        <img src="assets/images/hero2.png" alt="2025 Market Update">
+        <h3>2025 Market Update</h3>
+        <p>Rates, inventory, and what it means for buyers & sellers.</p>
+        <a class="btn" href="#">Read More</a>
+      </article>
+      <article class="card blog-card">
+        <img src="assets/images/hero3.jpg" alt="Staging Ideas">
+        <h3>Staging Ideas That Sell</h3>
+        <p>Small tweaks, big results—how to wow on walkthrough day.</p>
+        <a class="btn" href="#">Read More</a>
+      </article>
+      <article class="card blog-card">
+        <img src="assets/images/hero4.webp" alt="Moving Checklist">
+        <h3>The Ultimate Moving Checklist</h3>
+        <p>Stay sane and organized from boxes to broadband.</p>
+        <a class="btn" href="#">Read More</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+  
+
+<footer class="footer">
+  <div class="container cols">
+    <div>
+      <div class="brand" style="margin-bottom:0.5rem">
+         <img src="assets/images/logomain.png" alt=""/><span class="name"></span>
+      </div>
+      <!--<p class="small">A modern, glassy real estate template in green & white with subtle blur.</p>-->
+    </div>
+    <div>
+      <strong>Explore:</strong>
+      <ul style="list-style:none;padding:0;margin:0.5rem 0;">
+        <li><a href="listings.html">Latest Listings</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>Contact:</strong>
+      <ul style="list-style:none;padding:0;margin:0.5rem 0;">
+        <li><i class="fa-solid fa-envelope"></i> saloneose@gmail.com</li>
+      
+        <li><i class="fa-solid fa-phone-volume"></i> +232 (79) 553-965</li>
+        <li>
+          <i class="fa-brands fa-square-x-twitter"></i>
+          <i class="fa-brands fa-square-facebook"></i>
+          <i class="fa-brands fa-square-x-twitter"></i>
+          <i class="fa-brands fa-square-linkedin"></i>
+          : Salone Ose
+        </li>
+       
+      </ul>
+    </div>
+  </div>
+  <div class="container" style="margin-top:1rem"><span class="small">© 2025 Salone-Ose. All rights reserved.</span></div>
+</footer>
+
+
+<div id="toast"></div>
+
+  <script src="assets/js/main.js" defer></script>
+
+  
+  <!-- WhatsApp Chat Button -->
+<div class="whatsapp-chat">
+  <button id="chat-btn">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Chat with us">
+  </button>
+  <div class="chat-popup" id="chat-popup">
+    <h3>Chat with us on WhatsApp</h3>
+    <p>Need help? Send us a message.</p>
+    <a href="https://wa.me/23230844405" target="_blank" class="chat-link">Start Chat</a>
+  </div>
+</div>
+
+</body>
+</html>

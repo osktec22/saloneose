@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="1.2"/></filter>
+  </defs>
+  <g transform="translate(4,4)">
+    <rect width="40" height="40" rx="10" fill="url(#gg)" filter="url(#soft)"/>
+    <path d="M12 28 L20 10 L28 28 L20 34 Z" fill="white" opacity="0.95"/>
+  </g>
+  <text x="56" y="32" font-family="Inter,ui-sans-serif,system-ui,Segoe UI,Roboto" font-weight="800" font-size="20" fill="#0f172a">EmeraldBlur</text>
+</svg>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Listings</title>
+   <link rel="icon" href="assets/images/logomain.png" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  
+<header class="sticky">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="EmeraldBlur Home">
+      <img src="assets/images/logomain.png" alt=""/><span class="name"></span>
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+    <nav>
+      <ul>
+        <li><a class="" href="index.html">Home</a></li>
+        <li><a class="active" href="listings.html">Listings</a></li>
+        <li><a class="" href="about.html">About</a></li>
+        <li><a class="" href="blog.html">Blog</a></li>
+        <li><a class="" href="contact.html">Contact</a></li>
+        <li><button class="btn btn--primary open-inquiry" type="button">Inquiry</button></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  
+<div class="modal" id="inquiryModal" role="dialog" aria-modal="true" aria-labelledby="inqTitle">
+  <div class="panel">
+    <div class="hd">
+      <h3 id="inqTitle" style="margin:0">Quick Inquiry</h3>
+      <button class="close" id="closeModal" aria-label="Close">✕</button>
+    </div>
+    <form id="inquiryForm">
+      <div class="form-row">
+        <div>
+          <label class="required">Name</label>
+          <input class="input" name="name" placeholder="Esther Fatur Kargbo" required>
+        </div>
+        <div>
+          <label class="required">Email</label>
+          <input class="input" type="email" name="email" placeholder="saloneose@email.com" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div>
+          <label>Phone</label>
+          <input class="input" name="phone" placeholder="+232 79 123 456">
+        </div>
+        <div>
+          <label>Interest</label>
+          <select name="interest" class="input">
+            <option>Rent</option>
+            <option>Sell</option>
+            <option>Buy</option>
+          </select>
+        </div>
+      </div>
+      <div style="margin-top:0.6rem">
+        <label class="required">Message</label>
+        <textarea class="input" name="message" rows="4" placeholder="Tell us how we can help you out..." required></textarea>
+      </div>
+      <div style="display:flex;gap:0.5rem;justify-content:flex-end;margin-top:0.8rem">
+        <button type="button" class="btn" onclick="document.getElementById('inquiryModal').classList.remove('open')">Cancel</button>
+        <button class="btn btn--primary" type="submit">Send Inquiry</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  
+<section class="section">
+  <div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
+      <h2>All Listings</h2>
+      <div>
+        <label for="filterType" class="small">Filter:</label>
+        <select id="filterType" class="input" style="width:auto;display:inline-block">
+          <option value="all" selected>All</option>
+          <option value="apartment">Apartments</option>
+          <option value="house">Houses</option>
+        </select>
+      </div>
+    </div>
+    <div class="grid" style="margin-top:1rem">
+      <article class="card" data-type="apartment">
+        <img src="assets/images/L1.avif" alt="Urban Loft">
+        <h3>Urban Loft</h3>
+        <p>Le520,000 • 2 Beds • 2 Baths • 1,150 sqft</p>
+        <div style="display:flex;gap:0.5rem;margin-top:0.5rem">
+          <button class="btn btn--primary open-inquiry">Inquire</button>
+          <a class="btn" href="blog.html">Details</a>
+        </div>
+      </article>
+      <article class="card" data-type="house">
+        <img src="assets/images/L2.jpg" alt="Garden House">
+        <h3>Garden House</h3>
+        <p>Le410,000 • 3 Beds • 2 Baths • 1,560 sqft</p>
+        <div style="display:flex;gap:0.5rem;margin-top:0.5rem">
+          <button class="btn btn--primary open-inquiry">Inquire</button>
+          <a class="btn" href="blog.html">Details</a>
+        </div>
+      </article>
+      <article class="card" data-type="apartment">
+        <img src="assets/images/L3.png" alt="Riverside Flat">
+        <h3>Riverside Flat</h3>
+        <p>Le2,250/mo • 1 Bed • 1 Bath • 780 sqft</p>
+        <div style="display:flex;gap:0.5rem;margin-top:0.5rem">
+          <button class="btn btn--primary open-inquiry">Inquire</button>
+          <a class="btn" href="blog.html">Details</a>
+        </div>
+      </article>
+      <article class="card" data-type="house">
+        <img src="assets/images/L4.webp" alt="Suburban Retreat">
+        <h3>Suburban Retreat</h3>
+        <p>Le560,000 • 4 Beds • 3 Baths • 2,250 sqft</p>
+        <div style="display:flex;gap:0.5rem;margin-top:0.5rem">
+          <button class="btn btn--primary open-inquiry">Inquire</button>
+          <a class="btn" href="blog.html">Details</a>
+        </div>
+      </article>
+      <article class="card" data-type="apartment">
+        <img src="assets/images/L5.webp" alt="Penthouse View">
+        <h3>Penthouse View</h3>
+        <p>Le1.35M • 3 Beds • 3 Baths • 2,100 sqft</p>
+        <div style="display:flex;gap:0.5rem;margin-top:0.5rem">
+          <button class="btn btn--primary open-inquiry">Inquire</button>
+          <a class="btn" href="blog.html">Details</a>
+        </div>
+      </article>
+      <article class="card" data-type="house">
+        <img src="assets/images/L6.png" alt="Lakeside Villa">
+        <h3>Lakeside Villa</h3>
+        <p>Le980,000 • 5 Beds • 4 Baths • 3,100 sqft</p>
+        <div style="display:flex;gap:0.5rem;margin-top:0.5rem">
+          <button class="btn btn--primary open-inquiry">Inquire</button>
+          <a class="btn" href="blog.html">Details</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+  
+
+<footer class="footer">
+  <div class="container cols">
+    <div>
+      <div class="brand" style="margin-bottom:0.5rem">
+         <img src="assets/images/logomain.png" alt=""/><span class="name"></span>
+      </div>
+      <!--<p class="small">A modern, glassy real estate template in green & white with subtle blur.</p>-->
+    </div>
+    <div>
+      <strong>Explore:</strong>
+      <ul style="list-style:none;padding:0;margin:0.5rem 0;">
+        <li><a href="listings.html">Latest Listings</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>Contact:</strong>
+      <ul style="list-style:none;padding:0;margin:0.5rem 0;">
+        <li><i class="fa-solid fa-envelope"></i> saloneose@gmail.com</li>
+      
+        <li><i class="fa-solid fa-phone-volume"></i> +232 (79) 553-965</li>
+        <li>
+          <i class="fa-brands fa-square-x-twitter"></i>
+          <i class="fa-brands fa-square-facebook"></i>
+          <i class="fa-brands fa-square-x-twitter"></i>
+          <i class="fa-brands fa-square-linkedin"></i>
+          : Salone Ose
+        </li>
+       
+      </ul>
+    </div>
+  </div>
+  <div class="container" style="margin-top:1rem"><span class="small">© 2025 Salone-Ose. All rights reserved.</span></div>
+</footer>
+
+<div id="toast"></div>
+<script src="assets/js/main.js" defer></script>
+
+  <!-- WhatsApp Chat Button -->
+<div class="whatsapp-chat">
+  <button id="chat-btn">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Chat with us">
+  </button>
+  <div class="chat-popup" id="chat-popup">
+    <h3>Chat with us on WhatsApp</h3>
+    <p>Need help? Send us a message.</p>
+    <a href="https://wa.me/23230844405" target="_blank" class="chat-link">Start Chat</a>
+  </div>
+</div>
+
+
+</body>
+</html>
